@@ -2,6 +2,10 @@
 node_modules
 /dist
 
+# 抓取与实测缓存，以及由 tools/build-data.mjs 生成的数据
+.tmp-research/
+/public/data/
+
 
 # local env files
 .env.local
